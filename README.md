@@ -1,5 +1,5 @@
 > [!NOTE]
-> **Production Port:** A hardware-hardened `bfloat16` implementation of these kernels (with bidirectional `DLPack` FFI, `FP32` phase confinement, and homeostatic residual docking) is maintained under [`wave_bypass/`](https://github.com) in [**PJHkorea/Egregore**](https://github.com).
+> **Production Port:** A hardware-hardened `bfloat16` implementation of these kernels (with bidirectional `DLPack` FFI, `FP32` phase confinement, and homeostatic residual docking) is maintained under [`wave_bypass/`](https://github.com/PJHkorea/Egregore/tree/main/wave_bypass) in [**PJHkorea/Egregore**](https://github.com/PJHkorea/Egregore).
 
 
 ---
