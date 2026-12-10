@@ -1,3 +1,8 @@
+> **Architectural Blueprint & Production Integration**
+> This repository serves as the standalone reference blueprint for sub-quadratic wave-attention and O(1) KV-vessel mechanics. For the hardware-hardened, `bfloat16`-native production implementation—featuring zero-copy bidirectional DLPack FFI, FP32 phase/offset guardrails, bounded polynomial clamping, and closed-loop continual learning—refer to the [`wave_bypass`](https://github.com) subpackage in [**PJHkorea/Egregore**](https://github.com).
+
+---
+
 ### Architectural Scope & Directional PoCPlease note that this repository is a high-level Proof-of-Concept (PoC) constructed to validate the radical integration of JAX XLA + Low-Level FFI Boundaries + Distributed Compiler Sharding Fences.Rather than serving as a turn-key, production-ready library ready for instantaneous commercial deployment, this framework is designed to deliver a technological blueprint and architectural direction for overcoming systemic LLM inference bottlenecks. We welcome community collaboration to refine these boundaries.
 
 ## Softmax-Bypassing Wave Decoder (`jax-softmax-bypass`)
