@@ -1,5 +1,6 @@
-> **Architectural Blueprint & Production Integration**
-> This repository serves as the standalone reference blueprint for sub-quadratic wave-attention and O(1) KV-vessel mechanics. For the hardware-hardened, `bfloat16`-native production implementation—featuring zero-copy bidirectional DLPack FFI, FP32 phase/offset guardrails, bounded polynomial clamping, and closed-loop continual learning—refer to the [`wave_bypass`](https://github.com) subpackage in [**PJHkorea/Egregore**](https://github.com).
+> [!NOTE]
+> **Production Port:** A hardware-hardened `bfloat16` implementation of these kernels (with bidirectional `DLPack` FFI, `FP32` phase confinement, and homeostatic residual docking) is maintained under [`wave_bypass/`](https://github.com) in [**PJHkorea/Egregore**](https://github.com).
+
 
 ---
 
